@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Check List App</h1>
+        <p>Task done: <span id="task-done-count">0</span></p>
+        <p>Task missing: <span id="task-miss-count">0</span></p>
+        <button id="add-button">Add</button>
+    </header>
+
+    <main>
+        <form id="create-task" class="hidden">
+            <h2>Create a new Task</h2>
+            <label for="task-title">Title: </label>
+            <input type="text" id="task-title" name="task-title">
+            <button type="submit">Add</button>
+        </form>
+        <section id="delete-task" class="hidden">
+            <h2>Delete Tasks</h2>
+        </section>
+        <section>
+            <h2>Tasks</h2>
+            <div id="tasks-container"></div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+    
+</body>
+</html>

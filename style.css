@@ -1,0 +1,12 @@
+.cross-out {
+    text-decoration: line-through;
+}
+
+.show {
+    display: flex;
+    flex-direction: column;
+}
+
+.hidden {
+    display: none;
+}
